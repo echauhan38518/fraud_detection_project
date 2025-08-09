@@ -1,0 +1,5 @@
+Project: Fraud Detection using AutoEncoder (PyOD)
+Dataset: Credit Card Fraud Detection from Kaggle
+Main Script: src/autoencoder_fraud.py
+Dependencies: See requirements.txt
+IDE: Visual Studio Code
